@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : log-analysis-anomaly-detection
+# File        : log_analysis.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 log_analysis.py
 ───────────────────────────────────────────────────────────────
